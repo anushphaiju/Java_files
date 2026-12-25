@@ -11,7 +11,6 @@ class Employeeee extends Person {
     int employeeId;
     public Employeeee(String name, int age, int employeeId) {
         super(name, age); // Call parent constructor
-        this.employeeId = employeeId;
     }
     public void displayInfo() {
         System.out.println("Employee Name: " + name);
